@@ -1,0 +1,160 @@
+/* ============================
+   CYBER SECURITY THEME (MAIN)
+   ============================ */
+
+/* Import Bootstrap */
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+:root {
+  --cyber-blue: #06b6d4;
+  --cyber-purple: #7c3aed;
+  --cyber-green: #40c380;
+  --cyber-red: #ef4444;
+
+  --dark-100: #0f172a;
+  --dark-200: #0b1220;
+  --dark-300: #08101b;
+  --dark-400: #040613;
+}
+
+/* GLOBAL */
+body {
+  background: var(--dark-400);
+  color: #eaf2ff;
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* ROOT BACKGROUND */
+.dashboard-root {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #040613 0%, #071226 100%);
+}
+
+/* NAVBAR */
+.navbar-glass {
+  background: rgba(6, 10, 20, 0.45);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+/* LOGO */
+.logo-hex {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(135deg, #7c3aed, #06b6d4);
+  box-shadow: 0 8px 28px rgba(124, 58, 237, 0.22);
+}
+
+.brand-title {
+  color: #eaf2ff;
+  font-weight: 700;
+}
+
+/* GLASS CARDS */
+.glass {
+  background: rgba(255,255,255,0.02);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.07);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.45);
+}
+
+/* INPUTS */
+.form-input {
+  background: rgba(0,0,0,0.35);
+  border: 1px solid rgba(255,255,255,0.07);
+  color: #dbeafe;
+}
+
+.form-input:focus {
+  border-color: var(--cyber-blue);
+  box-shadow: 0 0 10px rgba(6,182,212,0.3);
+}
+
+/* BUTTONS */
+.neon-btn {
+  background: linear-gradient(90deg, #7c3aed, #06b6d4);
+  border: none;
+  color: white !important;
+  box-shadow: 0 5px 18px rgba(124,58,237,0.4);
+}
+
+.neon-btn:hover {
+  opacity: 0.85;
+}
+
+/* MODALS */
+.modal-cyber .modal-content {
+  background: rgba(3, 6, 12, 0.95) !important;
+  border: 1px solid rgba(255,255,255,0.05);
+  color: #eaf2ff;
+}
+
+.modal-header-cyber,
+.modal-footer-cyber {
+  border-color: rgba(255,255,255,0.05);
+}
+
+/* BREACH CARDS */
+.breach-card-modal {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.05);
+}
+
+/* ============= TABLE FIX (DASHBOARD) ============= */
+
+.table-cyber {
+  background: transparent !important;
+  border-collapse: collapse !important;
+  width: 100%;
+}
+
+/* Table header */
+.table-cyber thead {
+  background: rgba(255,255,255,0.06) !important;
+}
+
+.table-cyber thead th {
+  color: #9fb6c9 !important;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+/* Table rows */
+.table-cyber tbody tr {
+  background: rgba(255,255,255,0.04) !important;
+  transition: background 0.2s ease;
+}
+
+.table-cyber tbody tr:hover {
+  background: rgba(124,58,237,0.15) !important;
+}
+
+/* Table cells */
+.table-cyber tbody td {
+  color: #eaf2ff !important;
+  border-top: 1px solid rgba(255,255,255,0.05) !important;
+}
+
+/* Remove Bootstrap white border */
+.table-cyber td,
+.table-cyber th {
+  background: transparent !important;
+  border-color: rgba(255,255,255,0.05) !important;
+}
+
+/* Fix action buttons */
+.table-cyber button {
+  background: rgba(255,255,255,0.05) !important;
+  border: 1px solid rgba(255,255,255,0.15) !important;
+  color: #eaf2ff !important;
+}
+
+.table-cyber button:hover {
+  background: rgba(255,255,255,0.12) !important;
+}

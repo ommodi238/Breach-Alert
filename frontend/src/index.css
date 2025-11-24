@@ -1,0 +1,28 @@
+/* GLOBAL SCROLL FIX */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #040613;
+  overflow-x: hidden;
+}
+
+/* Cyber scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0b1220;
+}
+::-webkit-scrollbar-thumb {
+  background: #06b6d4;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #22d3ee;
+}
+
+/* Prevent white from bootstrap tables */
+.table > :not(caption) > * > * {
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
