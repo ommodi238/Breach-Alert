@@ -21,6 +21,16 @@ app.use("/api/auth", authRouter);
 app.use("/api/emails", emailsRouter);
 app.use("/api/scans", scansRouter);
 
+// Root check
+app.get("/", (req, res) => {
+  res.json({ message: "BreachAlert API running" });
+});
+
+// API base check
+app.get("/api", (req, res) => {
+  res.json({ message: "BreachAlert API base route active" });
+});
+
 // Basic health endpoint
 app.get("/api/health", (req, res) => {
   res.json({
